@@ -1,0 +1,20 @@
+# Dependencias y builds
+node_modules/
+.next/
+dist/
+
+# Variables de entorno
+.env
+.env.local
+
+# Credenciales (NO subir a git)
+newagent-phxf-8c18b0551a52.json
+*.pem
+*.key
+
+# Config local del backend (puede contener rutas sensibles)
+node_backend/config.json
+
+# Logs
+*.log
+
