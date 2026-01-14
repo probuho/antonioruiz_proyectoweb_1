@@ -1,0 +1,6 @@
+{
+  "port": 3001,
+  "dialogflow_project_id": "newagent-phxf",
+  "google_application_credentials": "../newagent-phxf-8c18b0551a52.json"
+}
+

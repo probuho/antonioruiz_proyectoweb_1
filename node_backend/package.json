@@ -1,0 +1,17 @@
+{
+  "name": "antonioruiz_proyectoweb_1_node_backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google-cloud/dialogflow": "^6.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "fuse.js": "^6.6.2"
+  }
+}
+
