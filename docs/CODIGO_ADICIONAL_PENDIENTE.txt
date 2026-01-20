@@ -1,0 +1,245 @@
+/* ============================================
+   CÓDIGO ADICIONAL PARA COMPLETAR LA IMPLEMENTACIÓN
+   ============================================ */
+
+/* ===== AGREGAR AL FINAL DE scripts/main.js ===== */
+
+/**
+ * Muestra dropdown para seleccionar módulo
+ */
+function show_module_selector_dropdown() {
+    // Remover dropdown existente si hay
+    const existing = document.getElementById('module-selector-dropdown');
+    if (existing) {
+        existing.remove();
+        return;
+    }
+
+    const badge = document.getElementById('active-module-badge');
+    if (!badge) return;
+
+    // Crear dropdown
+    const dropdown = document.createElement('div');
+    dropdown.id = 'module-selector-dropdown';
+    dropdown.className = 'module-selector-dropdown';
+    
+    dropdown.innerHTML = `
+        <div class="dropdown-item" data-module="principal">
+            <span class="material-symbols-outlined">chat</span>
+            <span>Chat Principal</span>
+        </div>
+        <div class="dropdown-item" data-module="sd1">
+            <span class="material-symbols-outlined">engineering</span>
+            <span>SD1 - Ingeniería de Instrucciones</span>
+        </div>
+        <div class="dropdown-item" data-module="sd2">
+            <span class="material-symbols-outlined">html</span>
+            <span>SD2 - Introducción a HTML5</span>
+        </div>
+        <div class="dropdown-item" data-module="sd3">
+            <span class="material-symbols-outlined">palette</span>
+            <span>SD3 - Estilos con CSS3</span>
+        </div>
+        <div class="dropdown-item" data-module="sd4">
+            <span class="material-symbols-outlined">code</span>
+            <span>SD4 - JavaScript Avanzado</span>
+        </div>
+    `;
+
+    // Posicionar dropdown
+    badge.parentElement.style.position = 'relative';
+    badge.parentElement.appendChild(dropdown);
+
+    // Event listeners para items
+    dropdown.querySelectorAll('.dropdown-item').forEach(item => {
+        item.addEventListener('click', () => {
+            const module_id = item.getAttribute('data-module');
+            switch_module(module_id);
+            dropdown.remove();
+        });
+    });
+
+    // Cerrar al hacer clic fuera
+    setTimeout(() => {
+        document.addEventListener('click', function close_dropdown(e) {
+            if (!dropdown.contains(e.target) && e.target !== badge) {
+                dropdown.remove();
+                document.removeEventListener('click', close_dropdown);
+            }
+        });
+    }, 100);
+}
+
+
+/* ===== AGREGAR AL FINAL DE styles/main.css ===== */
+
+/* Estilos para selector de módulo y botón volver */
+.expanded-module-selector {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.module-selector-label {
+    font-size: 0.75rem;
+    color: var(--color-white-40);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.active-module-badge {
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius-lg);
+    background: rgba(43, 140, 238, 0.1);
+    border: 1px solid rgba(43, 140, 238, 0.3);
+    color: #60a5fa;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.active-module-badge:hover {
+    background: rgba(43, 140, 238, 0.2);
+    border-color: rgba(43, 140, 238, 0.5);
+    transform: translateY(-1px);
+}
+
+.back-to-modules-button {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius-lg);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--color-white-10);
+    color: var(--color-white-80);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-to-modules-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--color-white-20);
+    color: var(--color-white);
+}
+
+.back-to-modules-button .material-symbols-outlined {
+    font-size: 1.125rem;
+}
+
+/* Dropdown selector de módulos */
+.module-selector-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 0.5rem;
+    min-width: 280px;
+    background: rgba(17, 26, 34, 0.98);
+    backdrop-filter: blur(40px);
+    border: 1px solid var(--color-white-10);
+    border-radius: var(--border-radius-xl);
+    padding: 0.5rem;
+    z-index: 100;
+    box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.5);
+    animation: dropdown-fade-in 0.2s ease;
+}
+
+@keyframes dropdown-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: var(--border-radius-lg);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: var(--color-white-80);
+    font-size: 0.875rem;
+}
+
+.dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--color-white);
+}
+
+.dropdown-item .material-symbols-outlined {
+    font-size: 1.25rem;
+    color: var(--color-primary);
+}
+
+/* Footer visible con sidebar activo */
+.expanded-view-container.chat-active .expanded-footer {
+    display: flex;
+    margin-left: 280px;
+}
+
+@media (max-width: 1024px) {
+    .expanded-view-container.chat-active .expanded-footer {
+        margin-left: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    .expanded-view-container.chat-active .expanded-footer {
+        margin-left: 0;
+    }
+    
+    .module-selector-label {
+        display: none;
+    }
+    
+    .back-button-text {
+        display: none;
+    }
+}
+
+
+/* ===== CAMBIOS EN index.html ===== */
+
+/*
+1. En el chat principal, ELIMINAR el botón de "más opciones":
+   
+   BUSCAR Y ELIMINAR estas líneas (aprox. línea 140):
+   <button class="icon-button" aria-label="Más opciones">
+       <span class="material-symbols-outlined">more_vert</span>
+   </button>
+
+2. Cambiar "Asistente IA" por "ASISTENTE IA" en el mensaje de bienvenida:
+   
+   BUSCAR (aprox. línea 165):
+   <span class="message-meta">Asistente IA • <span id="current-time"></span></span>
+   
+   CAMBIAR A:
+   <span class="message-meta">ASISTENTE IA • <span id="current-time"></span></span>
+
+3. Cambiar el nombre del asistente en el header del chat:
+   
+   BUSCAR (aprox. línea 125):
+   <h3 class="chat-title">Asistente IA</h3>
+   
+   CAMBIAR A:
+   <h3 class="chat-title">ASISTENTE IA</h3>
+*/
+
+
+/* ===== CAMBIOS ADICIONALES EN scripts/main.js ===== */
+
+/*
+1. En la función add_user_message(), cambiar "Asistente IA" por "ASISTENTE IA"
+2. En la función add_ai_message(), cambiar "Asistente IA" por "ASISTENTE IA"
+3. En la función copy_chat_to_expanded(), NO debe copiar al chat normal
+*/

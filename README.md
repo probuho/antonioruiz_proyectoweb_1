@@ -41,6 +41,7 @@ antonioruiz_proyectoweb_1/
 - Interfaz responsiva que se adapta a diferentes tamaños de pantalla
 - Feedback visual claro (estados de carga, éxito, error)
 - Accesibilidad con etiquetas semánticas HTML5
+- **Vista expandida a pantalla completa** con módulos de aprendizaje
 
 ### Funcionalidades
 - Campo de entrada para preguntas del usuario
@@ -48,6 +49,9 @@ antonioruiz_proyectoweb_1/
 - Visualización de respuestas generadas por la IA
 - Manejo de errores (red, API, validación)
 - Indicadores de estado en tiempo real
+- **Expansión del chat** con 4 módulos de aprendizaje (SD1-SD4)
+- **Panel lateral de historial** de conversación
+- **Selección rápida de temas** mediante tarjetas interactivas
 
 ## Instalación y Uso
 

@@ -1,22 +1,93 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aplicación web de chatbot con IA para la Unidad Curricular Inteligencia Artificial de la UNETI">
+    <meta name="description"
+        content="Aplicación web de chatbot con IA para la Unidad Curricular Inteligencia Artificial de la UNETI">
+    <link rel="icon" type="image/png" href="favicon.png">
     <title>Inteligencia artificial-Sección 4-5-2025-2</title>
-    
+
     <!-- Fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <!-- Material Symbols para iconos -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+
     <!-- Estilos principales -->
     <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/module-badges.css">
+
+    <!-- Configuración para Nuevo Modal (Usuario) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3B82F6",
+                        "background-light": "#F8FAFC",
+                        "background-dark": "#0F172A",
+                        "card-dark": "#1E293B",
+                        "accent-purple": "#6366F1",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        .modal-container {
+            backdrop-filter: blur(24px);
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            height: 100%; /* Adaptado al contenedor padre */
+            width: 100%;
+        }
+        .message-bubble {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .module-btn {
+            transition: all 0.2s ease;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+        }
+        .module-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-1px);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+    </style>
 </head>
+
 <body>
     <!-- Navegación superior -->
     <header class="header">
@@ -26,21 +97,19 @@
                     <span class="material-symbols-outlined">school</span>
                 </div>
                 <h2 class="header-title">
-                    UNETI <span class="header-separator">|</span> Portal Académico
+                    UNETI <span class="header-separator">|</span> Evaluación 1: Creando una aplicación web con IA
                 </h2>
             </div>
-            
+
             <nav class="header-nav">
-                <a href="#" class="nav-link">Acerca de</a>
-                <a href="#" class="nav-link">Curso</a>
-                <a href="#" class="nav-link">GitHub</a>
-            </nav>
-            
-            <div class="header-actions">
+                <a href="about.html" class="nav-link">Acerca de</a>
+                <a href="course.html" class="nav-link">Curso</a>
+                <a href="https://github.com/probuho/antonioruiz_proyectoweb_1" class="nav-link"
+                    target="_blank">GitHub</a>
                 <button class="icon-button" aria-label="Configuración">
                     <span class="material-symbols-outlined">settings</span>
                 </button>
-            </div>
+            </nav>
         </div>
     </header>
 
@@ -71,19 +140,21 @@
                     <span class="status-pulse"></span>
                     <span class="status-dot"></span>
                 </span>
-                <span class="badge-text">Curso Inteligencia Artificial 2025</span>
+                <span class="badge-text">Inteligencia artificial-Sección 4-5-2025-2</span>
             </div>
-            
+
             <h1 class="hero-title">IA UNETI</h1>
-            
+
             <h2 class="hero-subtitle">
                 Explorando la <span class="highlight-text">Inteligencia Artificial</span>
             </h2>
-            
+
             <p class="hero-description">
-                Un chatbot especializado diseñado para el currículo de IA 2025. Interactúa con nuestro asistente para aprender sobre ingeniería de instrucciones, desarrollo frontend y la integración de IA en aplicaciones web.
+                Un chatbot especializado diseñado para el currículo de IA 2025. Interactúa con nuestro asistente para
+                aprender sobre ingeniería de instrucciones, desarrollo frontend y la integración de IA en aplicaciones
+                web.
             </p>
-            
+
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
@@ -94,7 +165,7 @@
                         <p class="feature-subtitle">Sesión 01</p>
                     </div>
                 </div>
-                
+
                 <div class="feature-card">
                     <div class="feature-icon feature-icon-secondary">
                         <span class="material-symbols-outlined">web</span>
@@ -108,91 +179,123 @@
         </section>
 
         <!-- Columna derecha: Interfaz de chat -->
-        <section class="chat-section">
-            <div class="chat-container">
-                <!-- Encabezado del chat -->
-                <div class="chat-header">
-                    <div class="chat-header-info">
-                        <div class="chat-avatar-container">
-                            <div class="chat-avatar">
-                                <span class="material-symbols-outlined">smart_toy</span>
+        <section class="chat-section h-full flex flex-col">
+            <div
+                class="modal-container rounded-3xl relative h-full flex flex-col overflow-hidden border border-white/5 shadow-2xl bg-slate-900/60 backdrop-blur-md">
+                <header
+                    class="flex items-center justify-between px-4 py-4 border-b border-white/10 bg-slate-900/40 shrink-0">
+                    <div class="flex items-center space-x-3">
+                        <div class="relative">
+                            <div
+                                class="w-10 h-10 bg-gradient-to-tr from-sky-400 to-blue-600 rounded-full flex items-center justify-center shadow-lg">
+                                <span class="material-symbols-outlined text-white text-xl">smart_toy</span>
                             </div>
-                            <div class="chat-status-dot"></div>
+                            <div
+                                class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-500 border-2 border-slate-900 rounded-full">
+                            </div>
                         </div>
-                        <div class="chat-header-text">
-                            <h3 class="chat-title">Asistente IA</h3>
-                            <p class="chat-status">
-                                <span class="status-dot-small"></span> En línea
+                        <div>
+                            <h1 class="font-bold text-base tracking-tight leading-none mb-0.5 text-white">Socrates bot
+                            </h1>
+                            <p class="text-[10px] text-green-400 font-medium flex items-center">
+                                <span class="w-1 h-1 bg-green-400 rounded-full mr-1 animate-pulse"></span>
+                                En línea
                             </p>
                         </div>
                     </div>
-                    <button class="icon-button" aria-label="Más opciones">
-                        <span class="material-symbols-outlined">more_vert</span>
-                    </button>
-                </div>
-
-                <!-- Área de mensajes -->
-                <div class="chat-messages" id="chat-messages">
-                    <!-- Skeleton temporal visible hasta que el DOM se inicialice -->
-                    <div class="skeleton-chat-inline" id="skeleton-chat-inline">
-                        <div class="skeleton-chat-bubble-inline"></div>
-                        <div class="skeleton-chat-bubble-inline small"></div>
-                    </div>
-
-                    <!-- Separador de fecha -->
-                    <div class="date-separator">
-                        <span class="date-text">Hoy</span>
-                    </div>
-
-                    <!-- Mensaje de bienvenida de la IA -->
-                    <div class="message message-ai">
-                        <div class="message-avatar">
-                            <span class="material-symbols-outlined">smart_toy</span>
+                    <div class="flex items-center space-x-2">
+                        <div class="flex items-center bg-white/5 p-1 rounded-lg border border-white/5">
+                            <button
+                                class="module-btn module-badge-btn flex items-center space-x-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold text-blue-400 hover:bg-white/5 transition-colors"
+                                data-module="sd1" title="Módulo SD1">
+                                <span class="material-symbols-outlined text-xs">engineering</span>
+                                <span>SD1</span>
+                            </button>
+                            <div class="w-px h-3 bg-white/10 mx-0.5"></div>
+                            <button
+                                class="module-btn module-badge-btn flex items-center space-x-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold text-orange-400 hover:bg-white/5 transition-colors"
+                                data-module="sd2" title="Módulo SD2">
+                                <span class="material-symbols-outlined text-xs">html</span>
+                                <span>SD2</span>
+                            </button>
+                            <div class="w-px h-3 bg-white/10 mx-0.5"></div>
+                            <button
+                                class="module-btn module-badge-btn flex items-center space-x-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold text-sky-400 hover:bg-white/5 transition-colors"
+                                data-module="sd3" title="Módulo SD3">
+                                <span class="material-symbols-outlined text-xs">css</span>
+                                <span>SD3</span>
+                            </button>
+                            <div class="w-px h-3 bg-white/10 mx-0.5"></div>
+                            <button
+                                class="module-btn module-badge-btn flex items-center space-x-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold text-purple-400 hover:bg-white/5 transition-colors"
+                                data-module="sd4" title="Módulo SD4">
+                                <span class="material-symbols-outlined text-xs">construction</span>
+                                <span>SD4</span>
+                            </button>
                         </div>
-                        <div class="message-content">
-                            <span class="message-meta">Asistente IA • <span id="current-time"></span></span>
-                            <div class="message-bubble message-bubble-ai">
-                                <p>¡Hola! Soy el asistente IA de UNETI. 👋</p>
-                                <p class="message-text-secondary">Estoy entrenado en el currículo del curso. Puedes preguntarme sobre Ingeniería de Instrucciones, Desarrollo Frontend, HTML5, CSS3, JavaScript o la integración de IA en aplicaciones web.</p>
+                        <div class="flex items-center pl-1">
+                            <!-- Expanded toggle button -->
+                            <button id="expand-chat-button"
+                                class="p-1.5 text-slate-400 hover:text-white hover:bg-white/10 rounded-lg transition-colors"
+                                title="Expandir chat">
+                                <span class="material-symbols-outlined text-base">open_in_full</span>
+                            </button>
+                        </div>
+                    </div>
+                </header>
+
+                <main class="flex-1 overflow-y-auto px-4 py-5 md:px-5 space-y-5 custom-scrollbar" id="chat-messages">
+                    <div class="flex justify-center">
+                        <span
+                            class="px-2.5 py-0.5 rounded-full bg-white/5 text-[9px] font-bold text-slate-500 uppercase tracking-widest border border-white/5">Hoy</span>
+                    </div>
+
+                    <!-- Mensaje Inicial -->
+                    <div class="flex items-start space-x-3">
+                        <div
+                            class="w-7 h-7 rounded-full bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-xs text-emerald-400">smart_toy</span>
+                        </div>
+                        <div class="flex flex-col space-y-1 max-w-[90%]">
+                            <div class="flex items-center space-x-2 mb-0.5">
+                                <span class="text-[11px] font-semibold text-emerald-400">Socrates bot</span>
+                                <span class="text-[10px] text-slate-500">Ahora</span>
+                            </div>
+                            <div
+                                class="px-4 py-2.5 rounded-xl rounded-tl-none bg-slate-800/80 border border-slate-700/50 text-slate-200 shadow-lg backdrop-blur-sm">
+                                <p class="text-[13px] leading-relaxed whitespace-pre-wrap">¡Hola! Soy Socrates bot. ¿En
+                                    qué puedo ayudarte hoy? 👋</p>
+                                <p class="text-[11px] text-slate-400 mt-1.5 pt-1.5 border-t border-white/5">Usa los
+                                    botones superiores para cambiar de módulo.</p>
                             </div>
                         </div>
                     </div>
-                </div>
+                </main>
 
-                <!-- Área de entrada -->
-                <div class="chat-input-area">
-                    <div class="chat-input-container">
-                        <button class="input-icon-button" aria-label="Agregar archivo">
-                            <span class="material-symbols-outlined">add_circle</span>
-                        </button>
-                        <input 
-                            type="text" 
-                            id="user-input" 
-                            class="chat-input" 
-                            placeholder="Escribe tu pregunta sobre IA..."
-                            aria-label="Campo de entrada para preguntas"
-                        >
-                        <button 
-                            id="send-button" 
-                            class="send-button" 
-                            aria-label="Enviar mensaje"
-                        >
-                            <span class="material-symbols-outlined">send</span>
-                        </button>
+                <footer class="p-4 md:p-6 shrink-0 bg-transparent">
+                    <div class="w-full mx-auto relative">
+                        <div class="relative flex items-center group w-full">
+                            <input id="user-input"
+                                class="w-full bg-slate-800/60 border border-white/10 rounded-2xl py-4 pl-5 pr-14 focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none text-slate-200 placeholder-slate-500 transition-all shadow-lg text-sm"
+                                placeholder="Escribe tu pregunta sobre IA..." type="text" />
+                            <button id="send-button"
+                                class="absolute right-2 p-2 bg-primary hover:bg-blue-500 text-white rounded-xl transition-all shadow-md active:scale-95 flex items-center justify-center group-focus-within:bg-blue-500">
+                                <span class="material-symbols-outlined text-[20px]">send</span>
+                            </button>
+                        </div>
+                        <div class="mt-3 text-center">
+                            <p class="text-[10px] font-medium text-slate-600 uppercase tracking-wider">La IA puede
+                                producir información inexacta.</p>
+                        </div>
                     </div>
-                    <div class="input-footer">
-                        <p class="input-warning">La IA puede producir información inexacta.</p>
-                    </div>
-                </div>
+                </footer>
             </div>
-
-            <!-- Elementos decorativos de fondo -->
-            <div class="decorative-blur decorative-blur-1"></div>
-            <div class="decorative-blur decorative-blur-2"></div>
         </section>
     </main>
 
     <!-- Scripts -->
     <script src="scripts/main.js"></script>
+    <script src="scripts/module-badges.js"></script>
 </body>
+
 </html>

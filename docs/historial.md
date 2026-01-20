@@ -1,4 +1,5 @@
 # Contexto del proyecto e indexación
+
 _Exported on 1/14/2026 at 09:55:01 GMT-4 from Cursor (2.3.35)_
 
 ---
@@ -11,7 +12,6 @@ _Exported on 1/14/2026 at 09:55:01 GMT-4 from Cursor (2.3.35)_
 
 **Cursor**
 
-
 Revisando el repositorio en `agents.md-main` y analizando el contexto para entender qué hay que hacer.
 
 
@@ -21,16 +21,19 @@ Revisando el repositorio en `agents.md-main` y analizando el contexto para enten
 ### Contexto del curso (IA-UNETI.md)
 
 1. Objetivo del proyecto:
+   
    - Crear una aplicación web simple que integre IA.
    - Caso de uso sugerido: chatbot/FAQ que responda preguntas automáticamente.
    - Debe mejorar la interacción del usuario con respuestas instantáneas.
 
 2. Requisitos técnicos:
+   
    - Frontend: HTML5, CSS3, JavaScript.
    - IA: API preentrenada (Dialogflow de Google o Microsoft LUIS).
    - Herramientas: Visual Studio Code, servidor local (XAMPP) o hosting en la nube (Netlify/Vercel).
 
 3. Estructura del proyecto:
+   
    - Interfaz simple con campo de entrada para preguntas y área para mostrar respuestas.
    - Integración con API de IA mediante JavaScript (AJAX/Fetch API).
    - Manejo de errores.
@@ -45,12 +48,14 @@ Revisando el repositorio en `agents.md-main` y analizando el contexto para enten
 ### Lo que hay que hacer
 
 1. Crear una aplicación web simple (HTML/CSS/JS) que:
+   
    - Tenga una interfaz para que el usuario escriba preguntas.
    - Envíe esas preguntas a una API de IA.
    - Muestre las respuestas generadas por la IA.
    - Maneje errores básicos.
 
 2. El proyecto debe demostrar:
+   
    - Comprensión de ingeniería de instrucciones (código claro y organizado).
    - Integración básica de IA en desarrollo web.
    - Buenas prácticas de frontend.
@@ -107,7 +112,6 @@ respetar las convenciones de clean code
 
 **Cursor**
 
-
 Revisando la estructura de `AGENTS.md` para adaptarlo a este proyecto. Luego crearemos la carpeta del proyecto y el archivo `AGENTS.md` con las reglas no negociables.
 
 
@@ -117,7 +121,6 @@ Creando la carpeta del proyecto y el archivo `AGENTS.md` adaptado a este proyect
 
 
 Creando el archivo `AGENTS.md` con la estructura adaptada a este proyecto:
-
 
 ```markdown
 # AGENTS Guidelines for This Repository
@@ -153,6 +156,7 @@ Chatbot/FAQ que mejora la interacción del usuario proporcionando respuestas ins
 ### Estructura de Archivos Esperada
 
 ```
+
 antonioruiz_proyectoweb_1/
 ├── AGENTS.md (este archivo)
 ├── index.html (página principal)
@@ -161,6 +165,7 @@ antonioruiz_proyectoweb_1/
 ├── scripts/
 │   └── main.js (lógica de la aplicación)
 └── README.md (documentación del proyecto)
+
 ```
 
 ## Reglas No Negociables
@@ -302,7 +307,6 @@ Para probar la aplicación localmente:
 
 ```
 
-
 Carpeta del proyecto y archivo `AGENTS.md` creados. Resumen:
 
 ## Lo que se ha creado
@@ -349,10 +353,10 @@ aqui hay un codigo de ejemplo que debe ser responsivo , he utilizado STITCH de g
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <!-- Material Symbols -->
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <!-- Theme Configuration -->
@@ -386,19 +390,19 @@ aqui hay un codigo de ejemplo que debe ser responsivo , he utilizado STITCH de g
             border: 1px solid rgba(255, 255, 255, 0.1);
             box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
         }
-        
+
         .glass-bubble-ai {
             background: rgba(35, 54, 72, 0.6);
             backdrop-filter: blur(10px);
             border: 1px solid rgba(255, 255, 255, 0.05);
         }
-        
+    
         .glass-input {
             background: rgba(0, 0, 0, 0.3);
             backdrop-filter: blur(10px);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
-
+    
         /* Mesh Gradient Background Animation base (static for now but set up for depth) */
         .mesh-bg {
             background-color: #111a22;
@@ -412,6 +416,7 @@ aqui hay un codigo de ejemplo que debe ser responsivo , he utilizado STITCH de g
             background-attachment: fixed;
         }
     </style>
+
 </head>
 <body class="mesh-bg min-h-screen text-white font-display overflow-hidden flex flex-col">
 <!-- Top Navigation -->
@@ -481,7 +486,7 @@ aqui hay un codigo de ejemplo que debe ser responsivo , he utilizado STITCH de g
 <span class="material-symbols-outlined">code_blocks</span>
 </div>
 <div>
-<p class="text-sm font-bold">Python &amp; PyTorch</p>
+<p class="text-sm font-bold">Python & PyTorch</p>
 <p class="text-xs text-white/50">Module 02</p>
 </div>
 </div>
@@ -588,7 +593,6 @@ aqui hay un codigo de ejemplo que debe ser responsivo , he utilizado STITCH de g
 
 **Cursor**
 
-
 Revisando `AGENTS.md` actualizado. Luego crearemos la estructura del proyecto, conservando el efecto glassmorphism y adaptándolo al contexto del proyecto UNETI.
 
 
@@ -599,7 +603,6 @@ Creando la estructura del proyecto: conservando el efecto glassmorphism, adaptá
 
 Creando los archivos del proyecto, empezando por el HTML semántico:
 
-
 ```html
 <!DOCTYPE html>
 <html lang="es">
@@ -608,15 +611,15 @@ Creando los archivos del proyecto, empezando por el HTML semántico:
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Aplicación web de chatbot con IA para la Unidad Curricular Inteligencia Artificial de la UNETI">
     <title>IA UNETI - Chatbot con Inteligencia Artificial</title>
-    
+
     <!-- Fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Material Symbols para iconos -->
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-    
+
     <!-- Estilos principales -->
     <link rel="stylesheet" href="styles/main.css">
 </head>
@@ -632,13 +635,13 @@ Creando los archivos del proyecto, empezando por el HTML semántico:
                     UNETI <span class="header-separator">|</span> Portal Académico
                 </h2>
             </div>
-            
+
             <nav class="header-nav">
                 <a href="#" class="nav-link">Acerca de</a>
                 <a href="#" class="nav-link">Curso</a>
                 <a href="#" class="nav-link">GitHub</a>
             </nav>
-            
+
             <div class="header-actions">
                 <button class="icon-button" aria-label="Configuración">
                     <span class="material-symbols-outlined">settings</span>
@@ -659,17 +662,17 @@ Creando los archivos del proyecto, empezando por el HTML semántico:
                 </span>
                 <span class="badge-text">Curso Inteligencia Artificial 2025</span>
             </div>
-            
+
             <h1 class="hero-title">IA UNETI</h1>
-            
+
             <h2 class="hero-subtitle">
                 Explorando la <span class="highlight-text">Inteligencia Artificial</span>
             </h2>
-            
+
             <p class="hero-description">
                 Un chatbot especializado diseñado para el currículo de IA 2025. Interactúa con nuestro asistente para aprender sobre ingeniería de instrucciones, desarrollo frontend y la integración de IA en aplicaciones web.
             </p>
-            
+
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
@@ -680,7 +683,7 @@ Creando los archivos del proyecto, empezando por el HTML semántico:
                         <p class="feature-subtitle">Sesión 01</p>
                     </div>
                 </div>
-                
+
                 <div class="feature-card">
                     <div class="feature-icon feature-icon-secondary">
                         <span class="material-symbols-outlined">web</span>
@@ -793,9 +796,7 @@ Creando los archivos del proyecto, empezando por el HTML semántico:
 
 ```
 
-
 Creando el archivo CSS con el efecto glassmorphism y diseño responsivo:
-
 
 ```css
 /* ============================================
@@ -823,7 +824,7 @@ Creando el archivo CSS con el efecto glassmorphism y diseño responsivo:
     --color-purple: #6432c8;
     --color-cyan: #00d4ff;
     --color-green: #10b981;
-    
+
     --font-display: 'Space Grotesk', sans-serif;
     --font-size-xs: 0.625rem;    /* 10px */
     --font-size-sm: 0.75rem;     /* 12px */
@@ -836,20 +837,20 @@ Creando el archivo CSS con el efecto glassmorphism y diseño responsivo:
     --font-size-5xl: 3rem;       /* 48px */
     --font-size-6xl: 3.75rem;    /* 60px */
     --font-size-7xl: 4.5rem;     /* 72px */
-    
+
     --spacing-xs: 0.25rem;   /* 4px */
     --spacing-sm: 0.5rem;    /* 8px */
     --spacing-md: 1rem;      /* 16px */
     --spacing-lg: 1.5rem;    /* 24px */
     --spacing-xl: 2rem;      /* 32px */
     --spacing-2xl: 3rem;     /* 48px */
-    
+
     --border-radius-sm: 0.5rem;
     --border-radius-md: 1rem;
     --border-radius-lg: 1.5rem;
     --border-radius-xl: 2rem;
     --border-radius-full: 9999px;
-    
+
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
     --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
@@ -857,7 +858,7 @@ Creando el archivo CSS con el efecto glassmorphism y diseño responsivo:
     --shadow-2xl: 0 25px 50px rgba(0, 0, 0, 0.25);
     --shadow-primary: 0 0 15px rgba(43, 140, 238, 0.5);
     --shadow-primary-lg: 0 4px 15px rgba(43, 140, 238, 0.3);
-    
+
     --blur-sm: 10px;
     --blur-md: 20px;
     --blur-lg: 30px;
@@ -1656,26 +1657,26 @@ body::before {
     .header-nav {
         display: flex;
     }
-    
+
     .main-content {
         flex-direction: row;
         height: calc(100vh - 100px);
     }
-    
+
     .hero-section {
         width: 60%;
         padding-right: var(--spacing-xl);
         overflow-y: auto;
     }
-    
+
     .chat-section {
         width: 40%;
     }
-    
+
     .hero-title {
         font-size: var(--font-size-6xl);
     }
-    
+
     .hero-subtitle {
         font-size: var(--font-size-3xl);
     }
@@ -1686,7 +1687,7 @@ body::before {
     .hero-title {
         font-size: var(--font-size-7xl);
     }
-    
+
     .main-content {
         padding: var(--spacing-xl);
     }
@@ -1697,32 +1698,32 @@ body::before {
     .header-container {
         padding: var(--spacing-sm) var(--spacing-md);
     }
-    
+
     .header-title {
         font-size: var(--font-size-base);
     }
-    
+
     .hero-title {
         font-size: var(--font-size-4xl);
     }
-    
+
     .hero-subtitle {
         font-size: var(--font-size-xl);
     }
-    
+
     .hero-description {
         font-size: var(--font-size-base);
     }
-    
+
     .main-content {
         padding: var(--spacing-md);
         gap: var(--spacing-lg);
     }
-    
+
     .chat-container {
         min-height: 400px;
     }
-    
+
     .features-grid {
         flex-direction: column;
         width: 100%;
@@ -1734,24 +1735,24 @@ body::before {
     .header {
         padding: var(--spacing-md) var(--spacing-md);
     }
-    
+
     .header-title {
         font-size: var(--font-size-sm);
     }
-    
+
     .logo-icon {
         width: 1.5rem;
         height: 1.5rem;
     }
-    
+
     .hero-title {
         font-size: var(--font-size-3xl);
     }
-    
+
     .hero-subtitle {
         font-size: var(--font-size-lg);
     }
-    
+
     .main-content {
         padding: var(--spacing-sm);
     }
@@ -1759,9 +1760,7 @@ body::before {
 
 ```
 
-
 Creando el archivo JavaScript con la lógica básica, usando snake_case:
-
 
 ```javascript
 /**
@@ -1804,10 +1803,10 @@ document.addEventListener('DOMContentLoaded', function() {
 function initialize_app() {
     // Mostrar hora actual en el mensaje de bienvenida
     update_current_time();
-    
+
     // Event listener para el botón de enviar
     send_button.addEventListener('click', handle_send_message);
-    
+
     // Event listener para Enter en el input
     user_input.addEventListener('keypress', function(event) {
         if (event.key === 'Enter' && !event.shiftKey) {
@@ -1815,7 +1814,7 @@ function initialize_app() {
             handle_send_message();
         }
     });
-    
+
     // Scroll automático al final del chat al cargar
     scroll_to_bottom();
 }
@@ -1841,21 +1840,21 @@ function update_current_time() {
  */
 function handle_send_message() {
     const question = user_input.value.trim();
-    
+
     // Validar que la pregunta no esté vacía
     if (!validate_input(question)) {
         return;
     }
-    
+
     // Agregar mensaje del usuario al chat
     add_user_message(question);
-    
+
     // Limpiar el input
     user_input.value = '';
-    
+
     // Mostrar indicador de carga
     show_loading_indicator();
-    
+
     // Enviar pregunta a la API de IA
     // NOTA: Esta función debe ser implementada después de conocer
     // qué API de IA se utilizará y sus credenciales
@@ -1872,12 +1871,12 @@ function validate_input(input) {
         show_error_message('Por favor, escribe una pregunta antes de enviar.');
         return false;
     }
-    
+
     if (input.length > 1000) {
         show_error_message('La pregunta es demasiado larga. Por favor, acórtala a menos de 1000 caracteres.');
         return false;
     }
-    
+
     return true;
 }
 
@@ -1888,12 +1887,12 @@ function validate_input(input) {
 function add_user_message(message) {
     const message_container = document.createElement('div');
     message_container.className = 'message message-user';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-content">
             <div class="message-bubble message-bubble-user">
@@ -1902,7 +1901,7 @@ function add_user_message(message) {
             <span class="message-meta">Tú • ${time_string}</span>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -1913,15 +1912,15 @@ function add_user_message(message) {
  */
 function add_ai_message(message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -1933,7 +1932,7 @@ function add_ai_message(message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -1944,10 +1943,10 @@ function add_ai_message(message) {
  */
 function show_error_message(error_message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">error</span>
@@ -1958,7 +1957,7 @@ function show_error_message(error_message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -1973,7 +1972,7 @@ function show_error_message(error_message) {
 function show_loading_indicator() {
     if (loading_indicator) {
         loading_indicator.setAttribute('aria-hidden', 'false');
-        
+
         // Agregar el indicador al área de mensajes
         const typing_element = loading_indicator.cloneNode(true);
         typing_element.id = '';
@@ -1989,7 +1988,7 @@ function hide_loading_indicator() {
     if (loading_indicator) {
         loading_indicator.setAttribute('aria-hidden', 'true');
     }
-    
+
     // Remover todos los indicadores de escritura del chat
     const typing_indicators = chat_messages.querySelectorAll('.typing-indicator');
     typing_indicators.forEach(indicator => {
@@ -2047,7 +2046,7 @@ function send_to_ai_api(question) {
     // } catch (error) {
     //     handle_api_error(error);
     // }
-    
+
     // Por ahora, simulamos una respuesta después de un delay
     // ESTO DEBE SER REEMPLAZADO con la integración real de la API
     setTimeout(() => {
@@ -2062,9 +2061,9 @@ function send_to_ai_api(question) {
  */
 function handle_api_error(error) {
     console.error('Error al comunicarse con la API de IA:', error);
-    
+
     let error_message = 'Lo siento, ocurrió un error al procesar tu pregunta.';
-    
+
     // Personalizar mensaje según el tipo de error
     if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
         error_message = 'Error de conexión. Por favor, verifica tu conexión a internet e intenta nuevamente.';
@@ -2075,7 +2074,7 @@ function handle_api_error(error) {
     } else if (error.message.includes('500')) {
         error_message = 'Error del servidor. Por favor, intenta nuevamente más tarde.';
     }
-    
+
     show_error_message(error_message);
 }
 
@@ -2105,9 +2104,7 @@ function escape_html(text) {
 
 ```
 
-
 Creando el README.md y verificando errores:
-
 
 ```markdown
 # IA UNETI - Chatbot con Inteligencia Artificial
@@ -2136,6 +2133,7 @@ El proyecto consiste en una aplicación web simple que integra una API de Inteli
 ## Estructura del Proyecto
 
 ```
+
 antonioruiz_proyectoweb_1/
 ├── AGENTS.md              # Directrices para agentes de IA
 ├── README.md              # Este archivo
@@ -2144,6 +2142,7 @@ antonioruiz_proyectoweb_1/
 │   └── main.css           # Estilos CSS3 con glassmorphism
 └── scripts/
     └── main.js            # Lógica de la aplicación
+
 ```
 
 ## Características
@@ -2175,9 +2174,10 @@ antonioruiz_proyectoweb_1/
    # Si tienes el proyecto en un repositorio
    git clone [url-del-repositorio]
    cd antonioruiz_proyectoweb_1
-   ```
+```
 
 2. **Configurar la API de IA**
+   
    - Regístrate en la plataforma de IA seleccionada (Dialogflow, LUIS, etc.)
    - Obtén las credenciales/claves de API
    - Actualiza la función `send_to_ai_api()` en `scripts/main.js` con:
@@ -2186,45 +2186,52 @@ antonioruiz_proyectoweb_1/
      - El formato de solicitud y respuesta según la documentación
 
 3. **Ejecutar en servidor local**
-
    **Opción A: Python**
+   
    ```bash
    python -m http.server 8000
    ```
+   
    Luego abre: `http://localhost:8000`
-
    **Opción B: Node.js**
+   
    ```bash
    npx http-server
    ```
+   
    Luego abre: `http://localhost:8080`
-
    **Opción C: XAMPP**
+   
    - Coloca los archivos en la carpeta `htdocs`
    - Accede vía: `http://localhost/antonioruiz_proyectoweb_1`
 
 4. **Desplegar en la nube (Opcional)**
+   
    - **Netlify**: Arrastra la carpeta del proyecto a Netlify
    - **Vercel**: Conecta tu repositorio o arrastra la carpeta
 
 ## Configuración de la API de IA
 
 ### Importante
+
 Antes de usar la aplicación, debes configurar la integración con la API de IA. La función `send_to_ai_api()` en `scripts/main.js` actualmente contiene un placeholder.
 
 ### Pasos para Configurar:
 
 1. **Elegir una API de IA**
+   
    - Dialogflow de Google
    - Microsoft LUIS
    - Otra API de NLP
 
 2. **Obtener credenciales**
+   
    - Regístrate en la plataforma
    - Crea un proyecto/agente
    - Obtén las claves de API o tokens de autenticación
 
 3. **Implementar la integración**
+   
    - Revisa la documentación oficial de la API
    - Actualiza `send_to_ai_api()` con:
      - URL del endpoint
@@ -2243,6 +2250,7 @@ Antes de usar la aplicación, debes configurar la integración con la API de IA.
 ## Ingeniería de Instrucciones
 
 Este proyecto demuestra:
+
 - **Código claro y organizado**: Fácil de leer y entender
 - **Mantenibilidad**: Otros desarrolladores pueden modificar fácilmente
 - **Escalabilidad**: El código puede extenderse con nuevas funcionalidades
@@ -2254,15 +2262,18 @@ Este proyecto demuestra:
 Para probar la aplicación:
 
 1. **Pruebas de funcionalidad**
+   
    - Enviar preguntas válidas
    - Verificar que las respuestas se muestran correctamente
    - Probar el manejo de errores (desconectar internet, enviar solicitudes inválidas)
 
 2. **Pruebas de responsividad**
+   
    - Probar en diferentes tamaños de pantalla
    - Verificar en dispositivos móviles, tablets y desktop
 
 3. **Pruebas de accesibilidad**
+   
    - Verificar que los elementos son accesibles con teclado
    - Comprobar que los mensajes de error son claros
 
@@ -2342,10 +2353,10 @@ document.addEventListener('DOMContentLoaded', function() {
 function initialize_app() {
     // Mostrar hora actual en el mensaje de bienvenida
     update_current_time();
-    
+
     // Event listener para el botón de enviar
     send_button.addEventListener('click', handle_send_message);
-    
+
     // Event listener para Enter en el input
     user_input.addEventListener('keypress', function(event) {
         if (event.key === 'Enter' && !event.shiftKey) {
@@ -2353,7 +2364,7 @@ function initialize_app() {
             handle_send_message();
         }
     });
-    
+
     // Scroll automático al final del chat al cargar
     scroll_to_bottom();
 }
@@ -2379,21 +2390,21 @@ function update_current_time() {
  */
 function handle_send_message() {
     const question = user_input.value.trim();
-    
+
     // Validar que la pregunta no esté vacía
     if (!validate_input(question)) {
         return;
     }
-    
+
     // Agregar mensaje del usuario al chat
     add_user_message(question);
-    
+
     // Limpiar el input
     user_input.value = '';
-    
+
     // Mostrar indicador de carga
     show_loading_indicator();
-    
+
     // Enviar pregunta a la API de IA
     // NOTA: Esta función debe ser implementada después de conocer
     // qué API de IA se utilizará y sus credenciales
@@ -2410,12 +2421,12 @@ function validate_input(input) {
         show_error_message('Por favor, escribe una pregunta antes de enviar.');
         return false;
     }
-    
+
     if (input.length > 1000) {
         show_error_message('La pregunta es demasiado larga. Por favor, acórtala a menos de 1000 caracteres.');
         return false;
     }
-    
+
     return true;
 }
 
@@ -2426,12 +2437,12 @@ function validate_input(input) {
 function add_user_message(message) {
     const message_container = document.createElement('div');
     message_container.className = 'message message-user';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-content">
             <div class="message-bubble message-bubble-user">
@@ -2440,7 +2451,7 @@ function add_user_message(message) {
             <span class="message-meta">Tú • ${time_string}</span>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -2451,15 +2462,15 @@ function add_user_message(message) {
  */
 function add_ai_message(message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -2471,7 +2482,7 @@ function add_ai_message(message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -2482,10 +2493,10 @@ function add_ai_message(message) {
  */
 function show_error_message(error_message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">error</span>
@@ -2496,7 +2507,7 @@ function show_error_message(error_message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -2513,7 +2524,7 @@ function show_loading_indicator() {
     const loading_message = document.createElement('div');
     loading_message.className = 'message message-ai';
     loading_message.id = 'typing-indicator-message';
-    
+
     loading_message.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -2524,7 +2535,7 @@ function show_loading_indicator() {
             <span class="typing-dot"></span>
         </div>
     `;
-    
+
     chat_messages.appendChild(loading_message);
     scroll_to_bottom();
 }
@@ -2587,7 +2598,7 @@ function send_to_ai_api(question) {
     // } catch (error) {
     //     handle_api_error(error);
     // }
-    
+
     // Por ahora, simulamos una respuesta después de un delay
     // ESTO DEBE SER REEMPLAZADO con la integración real de la API
     setTimeout(() => {
@@ -2602,9 +2613,9 @@ function send_to_ai_api(question) {
  */
 function handle_api_error(error) {
     console.error('Error al comunicarse con la API de IA:', error);
-    
+
     let error_message = 'Lo siento, ocurrió un error al procesar tu pregunta.';
-    
+
     // Personalizar mensaje según el tipo de error
     if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
         error_message = 'Error de conexión. Por favor, verifica tu conexión a internet e intenta nuevamente.';
@@ -2615,7 +2626,7 @@ function handle_api_error(error) {
     } else if (error.message.includes('500')) {
         error_message = 'Error del servidor. Por favor, intenta nuevamente más tarde.';
     }
-    
+
     show_error_message(error_message);
 }
 
@@ -2645,9 +2656,7 @@ function escape_html(text) {
 
 ```
 
-
 Eliminando el elemento de carga del HTML, ya que se crea dinámicamente:
-
 
 ```html
 <!DOCTYPE html>
@@ -2657,15 +2666,15 @@ Eliminando el elemento de carga del HTML, ya que se crea dinámicamente:
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Aplicación web de chatbot con IA para la Unidad Curricular Inteligencia Artificial de la UNETI">
     <title>IA UNETI - Chatbot con Inteligencia Artificial</title>
-    
+
     <!-- Fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Material Symbols para iconos -->
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-    
+
     <!-- Estilos principales -->
     <link rel="stylesheet" href="styles/main.css">
 </head>
@@ -2681,13 +2690,13 @@ Eliminando el elemento de carga del HTML, ya que se crea dinámicamente:
                     UNETI <span class="header-separator">|</span> Portal Académico
                 </h2>
             </div>
-            
+
             <nav class="header-nav">
                 <a href="#" class="nav-link">Acerca de</a>
                 <a href="#" class="nav-link">Curso</a>
                 <a href="#" class="nav-link">GitHub</a>
             </nav>
-            
+
             <div class="header-actions">
                 <button class="icon-button" aria-label="Configuración">
                     <span class="material-symbols-outlined">settings</span>
@@ -2708,17 +2717,17 @@ Eliminando el elemento de carga del HTML, ya que se crea dinámicamente:
                 </span>
                 <span class="badge-text">Curso Inteligencia Artificial 2025</span>
             </div>
-            
+
             <h1 class="hero-title">IA UNETI</h1>
-            
+
             <h2 class="hero-subtitle">
                 Explorando la <span class="highlight-text">Inteligencia Artificial</span>
             </h2>
-            
+
             <p class="hero-description">
                 Un chatbot especializado diseñado para el currículo de IA 2025. Interactúa con nuestro asistente para aprender sobre ingeniería de instrucciones, desarrollo frontend y la integración de IA en aplicaciones web.
             </p>
-            
+
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
@@ -2729,7 +2738,7 @@ Eliminando el elemento de carga del HTML, ya que se crea dinámicamente:
                         <p class="feature-subtitle">Sesión 01</p>
                     </div>
                 </div>
-                
+
                 <div class="feature-card">
                     <div class="feature-icon feature-icon-secondary">
                         <span class="material-symbols-outlined">web</span>
@@ -2868,10 +2877,10 @@ document.addEventListener('DOMContentLoaded', function() {
 function initialize_app() {
     // Mostrar hora actual en el mensaje de bienvenida
     update_current_time();
-    
+
     // Event listener para el botón de enviar
     send_button.addEventListener('click', handle_send_message);
-    
+
     // Event listener para Enter en el input
     user_input.addEventListener('keypress', function(event) {
         if (event.key === 'Enter' && !event.shiftKey) {
@@ -2879,7 +2888,7 @@ function initialize_app() {
             handle_send_message();
         }
     });
-    
+
     // Scroll automático al final del chat al cargar
     scroll_to_bottom();
 }
@@ -2905,21 +2914,21 @@ function update_current_time() {
  */
 function handle_send_message() {
     const question = user_input.value.trim();
-    
+
     // Validar que la pregunta no esté vacía
     if (!validate_input(question)) {
         return;
     }
-    
+
     // Agregar mensaje del usuario al chat
     add_user_message(question);
-    
+
     // Limpiar el input
     user_input.value = '';
-    
+
     // Mostrar indicador de carga
     show_loading_indicator();
-    
+
     // Enviar pregunta a la API de IA
     // NOTA: Esta función debe ser implementada después de conocer
     // qué API de IA se utilizará y sus credenciales
@@ -2936,12 +2945,12 @@ function validate_input(input) {
         show_error_message('Por favor, escribe una pregunta antes de enviar.');
         return false;
     }
-    
+
     if (input.length > 1000) {
         show_error_message('La pregunta es demasiado larga. Por favor, acórtala a menos de 1000 caracteres.');
         return false;
     }
-    
+
     return true;
 }
 
@@ -2952,12 +2961,12 @@ function validate_input(input) {
 function add_user_message(message) {
     const message_container = document.createElement('div');
     message_container.className = 'message message-user';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-content">
             <div class="message-bubble message-bubble-user">
@@ -2966,7 +2975,7 @@ function add_user_message(message) {
             <span class="message-meta">Tú • ${time_string}</span>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -2977,15 +2986,15 @@ function add_user_message(message) {
  */
 function add_ai_message(message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -2997,7 +3006,7 @@ function add_ai_message(message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -3008,10 +3017,10 @@ function add_ai_message(message) {
  */
 function show_error_message(error_message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">error</span>
@@ -3022,7 +3031,7 @@ function show_error_message(error_message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -3039,7 +3048,7 @@ function show_loading_indicator() {
     const loading_message = document.createElement('div');
     loading_message.className = 'message message-ai';
     loading_message.id = 'typing-indicator-message';
-    
+
     loading_message.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -3050,7 +3059,7 @@ function show_loading_indicator() {
             <span class="typing-dot"></span>
         </div>
     `;
-    
+
     chat_messages.appendChild(loading_message);
     scroll_to_bottom();
 }
@@ -3113,7 +3122,7 @@ function send_to_ai_api(question) {
     // } catch (error) {
     //     handle_api_error(error);
     // }
-    
+
     // Por ahora, simulamos una respuesta después de un delay
     // ESTO DEBE SER REEMPLAZADO con la integración real de la API
     setTimeout(() => {
@@ -3128,9 +3137,9 @@ function send_to_ai_api(question) {
  */
 function handle_api_error(error) {
     console.error('Error al comunicarse con la API de IA:', error);
-    
+
     let error_message = 'Lo siento, ocurrió un error al procesar tu pregunta.';
-    
+
     // Personalizar mensaje según el tipo de error
     if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
         error_message = 'Error de conexión. Por favor, verifica tu conexión a internet e intenta nuevamente.';
@@ -3141,7 +3150,7 @@ function handle_api_error(error) {
     } else if (error.message.includes('500')) {
         error_message = 'Error del servidor. Por favor, intenta nuevamente más tarde.';
     }
-    
+
     show_error_message(error_message);
 }
 
@@ -3197,7 +3206,7 @@ function escape_html(text) {
     --color-purple: #6432c8;
     --color-cyan: #00d4ff;
     --color-green: #10b981;
-    
+
     --font-display: 'Space Grotesk', sans-serif;
     --font-size-xs: 0.625rem;    /* 10px */
     --font-size-sm: 0.75rem;     /* 12px */
@@ -3210,20 +3219,20 @@ function escape_html(text) {
     --font-size-5xl: 3rem;       /* 48px */
     --font-size-6xl: 3.75rem;    /* 60px */
     --font-size-7xl: 4.5rem;     /* 72px */
-    
+
     --spacing-xs: 0.25rem;   /* 4px */
     --spacing-sm: 0.5rem;    /* 8px */
     --spacing-md: 1rem;      /* 16px */
     --spacing-lg: 1.5rem;    /* 24px */
     --spacing-xl: 2rem;      /* 32px */
     --spacing-2xl: 3rem;     /* 48px */
-    
+
     --border-radius-sm: 0.5rem;
     --border-radius-md: 1rem;
     --border-radius-lg: 1.5rem;
     --border-radius-xl: 2rem;
     --border-radius-full: 9999px;
-    
+
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
     --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
@@ -3231,7 +3240,7 @@ function escape_html(text) {
     --shadow-2xl: 0 25px 50px rgba(0, 0, 0, 0.25);
     --shadow-primary: 0 0 15px rgba(43, 140, 238, 0.5);
     --shadow-primary-lg: 0 4px 15px rgba(43, 140, 238, 0.3);
-    
+
     --blur-sm: 10px;
     --blur-md: 20px;
     --blur-lg: 30px;
@@ -4024,26 +4033,26 @@ body::before {
     .header-nav {
         display: flex;
     }
-    
+
     .main-content {
         flex-direction: row;
         height: calc(100vh - 100px);
     }
-    
+
     .hero-section {
         width: 60%;
         padding-right: var(--spacing-xl);
         overflow-y: auto;
     }
-    
+
     .chat-section {
         width: 40%;
     }
-    
+
     .hero-title {
         font-size: var(--font-size-6xl);
     }
-    
+
     .hero-subtitle {
         font-size: var(--font-size-3xl);
     }
@@ -4054,7 +4063,7 @@ body::before {
     .hero-title {
         font-size: var(--font-size-7xl);
     }
-    
+
     .main-content {
         padding: var(--spacing-xl);
     }
@@ -4065,32 +4074,32 @@ body::before {
     .header-container {
         padding: var(--spacing-sm) var(--spacing-md);
     }
-    
+
     .header-title {
         font-size: var(--font-size-base);
     }
-    
+
     .hero-title {
         font-size: var(--font-size-4xl);
     }
-    
+
     .hero-subtitle {
         font-size: var(--font-size-xl);
     }
-    
+
     .hero-description {
         font-size: var(--font-size-base);
     }
-    
+
     .main-content {
         padding: var(--spacing-md);
         gap: var(--spacing-lg);
     }
-    
+
     .chat-container {
         min-height: 400px;
     }
-    
+
     .features-grid {
         flex-direction: column;
         width: 100%;
@@ -4102,31 +4111,30 @@ body::before {
     .header {
         padding: var(--spacing-md) var(--spacing-md);
     }
-    
+
     .header-title {
         font-size: var(--font-size-sm);
     }
-    
+
     .logo-icon {
         width: 1.5rem;
         height: 1.5rem;
     }
-    
+
     .hero-title {
         font-size: var(--font-size-3xl);
     }
-    
+
     .hero-subtitle {
         font-size: var(--font-size-lg);
     }
-    
+
     .main-content {
         padding: var(--spacing-sm);
     }
 }
 
 ```
-
 
 Verificando que no haya errores:
 
@@ -4137,6 +4145,7 @@ Proyecto creado. Resumen:
 ## Proyecto creado
 
 ### Estructura del proyecto
+
 ```
 antonioruiz_proyectoweb_1/
 ├── AGENTS.md          # Directrices para agentes de IA
@@ -4151,22 +4160,26 @@ antonioruiz_proyectoweb_1/
 ### Características implementadas
 
 1. Efecto glassmorphism
+   
    - Paneles con blur y transparencia
    - Burbujas de mensajes con efecto glass
    - Input con efecto glass
    - Fondo con gradiente mesh
 
 2. Diseño responsivo
+   
    - Adaptado a móviles, tablets y desktop
    - Media queries para diferentes tamaños
    - Navegación adaptable
 
 3. Contexto UNETI
+   
    - Referencias al curso de IA de UNETI
    - Eliminadas referencias a "Neural Networks" y "Python & PyTorch"
    - Contenido alineado con el currículo del curso
 
 4. Convenciones de código
+   
    - Snake_case para archivos, variables y funciones
    - Código modular y documentado
    - HTML5 semántico
@@ -4174,6 +4187,7 @@ antonioruiz_proyectoweb_1/
    - JavaScript con funciones claras
 
 5. Funcionalidades básicas
+   
    - Interfaz de chat funcional
    - Envío de mensajes con Enter o botón
    - Indicador de carga (typing)
@@ -4186,20 +4200,24 @@ antonioruiz_proyectoweb_1/
 La integración con la API de IA está preparada pero no implementada. Según `AGENTS.md`, debo preguntar antes de asumir:
 
 1. ¿Qué API de IA quieres usar?
+   
    - Dialogflow de Google
    - Microsoft LUIS
    - Otra (especifica cuál)
 
 2. ¿Tienes las credenciales/claves de API?
+   
    - Si las tienes, compártelas (o indícame dónde configurarlas)
    - Si no, te ayudo a obtenerlas
 
 3. ¿Tienes acceso a la documentación de la API?
+   
    - Necesito la documentación para implementar correctamente la integración
 
 ### Cómo probar el proyecto
 
 1. Abre `index.html` en un navegador o usa un servidor local:
+   
    ```bash
    # Con Python
    python -m http.server 8000
@@ -4232,7 +4250,7 @@ antonioruiz_proyectoweb_1/
 ```shellscript
    # Con Python
    python -m http.server 8000
-   
+
    # Con Node.js
    npx http-server
 ```
@@ -4257,7 +4275,9 @@ Si no, te ayudo a obtenerlas
 Necesito la documentación para implementar correctamente la integración
 Cómo probar el proyecto
 Abre index.html en un navegador o usa un servidor local:
-   # Con Python   python -m http.server 8000      # Con Node.js   npx http-server
+
+# Con Python   python -m http.server 8000      # Con Node.js   npx http-server
+
 La interfaz funciona, pero las respuestas de la IA son placeholders hasta configurar la API.
 Próximos pasos
 Decidir qué API de IA usar
@@ -4305,6 +4325,7 @@ Chatbot/FAQ que mejora la interacción del usuario proporcionando respuestas ins
 ### Estructura de Archivos Esperada
 
 ```
+
 antonioruiz_proyectoweb_1/
 ├── AGENTS.md (este archivo)
 ├── index.html (página principal)
@@ -4313,6 +4334,7 @@ antonioruiz_proyectoweb_1/
 ├── scripts/
 │   └── main.js (lógica de la aplicación)
 └── README.md (documentación del proyecto)
+
 ```
 
 ## Reglas No Negociables
@@ -4481,6 +4503,7 @@ El proyecto consiste en una aplicación web simple que integra una API de Inteli
 ## Estructura del Proyecto
 
 ```
+
 antonioruiz_proyectoweb_1/
 ├── AGENTS.md              # Directrices para agentes de IA
 ├── README.md              # Este archivo
@@ -4489,6 +4512,7 @@ antonioruiz_proyectoweb_1/
 │   └── main.css           # Estilos CSS3 con glassmorphism
 └── scripts/
     └── main.js            # Lógica de la aplicación
+
 ```
 
 ## Características
@@ -4520,9 +4544,10 @@ antonioruiz_proyectoweb_1/
    # Si tienes el proyecto en un repositorio
    git clone [url-del-repositorio]
    cd antonioruiz_proyectoweb_1
-   ```
+```
 
 2. **Configurar la API de IA**
+   
    - Regístrate en la plataforma de IA seleccionada (Dialogflow, LUIS, etc.)
    - Obtén las credenciales/claves de API
    - Actualiza la función `send_to_ai_api()` en `scripts/main.js` con:
@@ -4531,39 +4556,45 @@ antonioruiz_proyectoweb_1/
      - El formato de solicitud y respuesta según la documentación
 
 3. **Ejecutar en servidor local**
-
    **Opción A: Node.js**
+   
    ```bash
    npx http-server
    ```
+   
    Luego abre: `http://localhost:8080`
-
    **Opción B: XAMPP**
+   
    - Coloca los archivos en la carpeta `htdocs`
    - Accede vía: `http://localhost/antonioruiz_proyectoweb_1`
 
 4. **Desplegar en la nube (Opcional)**
+   
    - **Netlify**: Arrastra la carpeta del proyecto a Netlify
    - **Vercel**: Conecta tu repositorio o arrastra la carpeta
 
 ## Configuración de la API de IA
 
 ### Importante
+
 Antes de usar la aplicación, debes configurar la integración con la API de IA. La función `send_to_ai_api()` en `scripts/main.js` actualmente contiene un placeholder.
 
 ### Pasos para Configurar:
 
 1. **Elegir una API de IA**
+   
    - Dialogflow de Google
    - Microsoft LUIS
    - Otra API de NLP
 
 2. **Obtener credenciales**
+   
    - Regístrate en la plataforma
    - Crea un proyecto/agente
    - Obtén las claves de API o tokens de autenticación
 
 3. **Implementar la integración**
+   
    - Revisa la documentación oficial de la API
    - Actualiza `send_to_ai_api()` con:
      - URL del endpoint
@@ -4582,6 +4613,7 @@ Antes de usar la aplicación, debes configurar la integración con la API de IA.
 ## Ingeniería de Instrucciones
 
 Este proyecto demuestra:
+
 - **Código claro y organizado**: Fácil de leer y entender
 - **Mantenibilidad**: Otros desarrolladores pueden modificar fácilmente
 - **Escalabilidad**: El código puede extenderse con nuevas funcionalidades
@@ -4593,15 +4625,18 @@ Este proyecto demuestra:
 Para probar la aplicación:
 
 1. **Pruebas de funcionalidad**
+   
    - Enviar preguntas válidas
    - Verificar que las respuestas se muestran correctamente
    - Probar el manejo de errores (desconectar internet, enviar solicitudes inválidas)
 
 2. **Pruebas de responsividad**
+   
    - Probar en diferentes tamaños de pantalla
    - Verificar en dispositivos móviles, tablets y desktop
 
 3. **Pruebas de accesibilidad**
+   
    - Verificar que los elementos son accesibles con teclado
    - Comprobar que los mensajes de error son claros
 
@@ -5004,10 +5039,10 @@ document.addEventListener('DOMContentLoaded', function() {
 function initialize_app() {
     // Mostrar hora actual en el mensaje de bienvenida
     update_current_time();
-    
+
     // Event listener para el botón de enviar
     send_button.addEventListener('click', handle_send_message);
-    
+
     // Event listener para Enter en el input
     user_input.addEventListener('keypress', function(event) {
         if (event.key === 'Enter' && !event.shiftKey) {
@@ -5015,7 +5050,7 @@ function initialize_app() {
             handle_send_message();
         }
     });
-    
+
     // Scroll automático al final del chat al cargar
     scroll_to_bottom();
 }
@@ -5041,21 +5076,21 @@ function update_current_time() {
  */
 function handle_send_message() {
     const question = user_input.value.trim();
-    
+
     // Validar que la pregunta no esté vacía
     if (!validate_input(question)) {
         return;
     }
-    
+
     // Agregar mensaje del usuario al chat
     add_user_message(question);
-    
+
     // Limpiar el input
     user_input.value = '';
-    
+
     // Mostrar indicador de carga
     show_loading_indicator();
-    
+
     // Enviar pregunta a la API de IA
     // NOTA: Esta función debe ser implementada después de conocer
     // qué API de IA se utilizará y sus credenciales
@@ -5072,12 +5107,12 @@ function validate_input(input) {
         show_error_message('Por favor, escribe una pregunta antes de enviar.');
         return false;
     }
-    
+
     if (input.length > 1000) {
         show_error_message('La pregunta es demasiado larga. Por favor, acórtala a menos de 1000 caracteres.');
         return false;
     }
-    
+
     return true;
 }
 
@@ -5088,12 +5123,12 @@ function validate_input(input) {
 function add_user_message(message) {
     const message_container = document.createElement('div');
     message_container.className = 'message message-user';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-content">
             <div class="message-bubble message-bubble-user">
@@ -5102,7 +5137,7 @@ function add_user_message(message) {
             <span class="message-meta">Tú • ${time_string}</span>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -5113,15 +5148,15 @@ function add_user_message(message) {
  */
 function add_ai_message(message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     const now = new Date();
     const hours = now.getHours().toString().padStart(2, '0');
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const time_string = `${hours}:${minutes}`;
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -5133,7 +5168,7 @@ function add_ai_message(message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -5144,10 +5179,10 @@ function add_ai_message(message) {
  */
 function show_error_message(error_message) {
     hide_loading_indicator();
-    
+
     const message_container = document.createElement('div');
     message_container.className = 'message message-ai';
-    
+
     message_container.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">error</span>
@@ -5158,7 +5193,7 @@ function show_error_message(error_message) {
             </div>
         </div>
     `;
-    
+
     chat_messages.appendChild(message_container);
     scroll_to_bottom();
 }
@@ -5175,7 +5210,7 @@ function show_loading_indicator() {
     const loading_message = document.createElement('div');
     loading_message.className = 'message message-ai';
     loading_message.id = 'typing-indicator-message';
-    
+
     loading_message.innerHTML = `
         <div class="message-avatar">
             <span class="material-symbols-outlined">smart_toy</span>
@@ -5186,7 +5221,7 @@ function show_loading_indicator() {
             <span class="typing-dot"></span>
         </div>
     `;
-    
+
     chat_messages.appendChild(loading_message);
     scroll_to_bottom();
 }
@@ -5278,9 +5313,9 @@ function send_to_ai_api(question) {
  */
 function handle_api_error(error) {
     console.error('Error al comunicarse con la API de IA:', error);
-    
+
     let error_message = 'Lo siento, ocurrió un error al procesar tu pregunta.';
-    
+
     // Personalizar mensaje según el tipo de error
     if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
         error_message = 'Error de conexión. Por favor, verifica tu conexión a internet e intenta nuevamente.';
@@ -5291,7 +5326,7 @@ function handle_api_error(error) {
     } else if (error.message.includes('500')) {
         error_message = 'Error del servidor. Por favor, intenta nuevamente más tarde.';
     }
-    
+
     show_error_message(error_message);
 }
 
@@ -5348,6 +5383,7 @@ El proyecto consiste en una aplicación web simple que integra una API de Inteli
 ## Estructura del Proyecto
 
 ```
+
 antonioruiz_proyectoweb_1/
 ├── AGENTS.md              # Directrices para agentes de IA
 ├── README.md              # Este archivo
@@ -5356,6 +5392,7 @@ antonioruiz_proyectoweb_1/
 │   └── main.css           # Estilos CSS3 con glassmorphism
 └── scripts/
     └── main.js            # Lógica de la aplicación
+
 ```
 
 ## Características
@@ -5388,14 +5425,16 @@ antonioruiz_proyectoweb_1/
    # Si tienes el proyecto en un repositorio
    git clone [url-del-repositorio]
    cd antonioruiz_proyectoweb_1
-   ```
+```
 
 2. **Configurar la API de IA**
+   
    - Este proyecto usa **Dialogflow (Google)** mediante un **backend Node.js**.
    - **No pongas el JSON de Google en el frontend**.
    - El archivo JSON (cuenta de servicio) debe quedar fuera de git (ya está en `.gitignore`).
 
 3. **Arrancar el backend Node (Dialogflow proxy)**
+   
    1) Entra a la carpeta:
       - `antonioruiz_proyectoweb_1/node_backend/`
    2) Crea tu config local:
@@ -5409,41 +5448,48 @@ antonioruiz_proyectoweb_1/
       - Abre en el navegador: `http://localhost:3001/api/health`
 
 4. **Ejecutar el frontend en servidor local**
-
    **Opción A: Node.js (servidor estático)**
+   
    - Desde la carpeta `antonioruiz_proyectoweb_1/`:
      - `npx http-server`
    - Luego abre: `http://localhost:8080`
-
+   
    **Opción B: XAMPP**
+   
    - Coloca los archivos en la carpeta `htdocs`
    - Accede vía: `http://localhost/antonioruiz_proyectoweb_1`
 
-4. **Desplegar en la nube (Opcional)**
+5. **Desplegar en la nube (Opcional)**
+   
    - **Netlify**: Arrastra la carpeta del proyecto a Netlify
    - **Vercel**: Conecta tu repositorio o arrastra la carpeta
 
 ## Configuración de la API de IA
 
 ### Importante
+
 Antes de usar la aplicación, debes tener el **backend Node** funcionando, porque es el que habla con Dialogflow de forma segura.
 
 ### Pasos para Configurar:
 
 1. **Tener Dialogflow listo**
+   
    - Agente creado
    - Intents con respuestas (por ejemplo, `Default Welcome Intent`)
 
 2. **Tener credenciales (JSON)**
+   
    - Archivo JSON de cuenta de servicio descargado desde Google Cloud
    - Guardado en la raíz del proyecto (como lo tienes ahora)
 
 3. **Configurar el backend**
+   
    - `node_backend/config.json` debe incluir:
      - `dialogflow_project_id`
      - `google_application_credentials` (ruta al JSON)
 
 4. **Verificar**
+   
    - Si `POST http://localhost:3001/api/chat` responde con texto, ya está conectado.
 
 ## Convenciones de Código
@@ -5457,6 +5503,7 @@ Antes de usar la aplicación, debes tener el **backend Node** funcionando, porqu
 ## Ingeniería de Instrucciones
 
 Este proyecto demuestra:
+
 - **Código claro y organizado**: Fácil de leer y entender
 - **Mantenibilidad**: Otros desarrolladores pueden modificar fácilmente
 - **Escalabilidad**: El código puede extenderse con nuevas funcionalidades
@@ -5468,15 +5515,18 @@ Este proyecto demuestra:
 Para probar la aplicación:
 
 1. **Pruebas de funcionalidad**
+   
    - Enviar preguntas válidas
    - Verificar que las respuestas se muestran correctamente
    - Probar el manejo de errores (desconectar internet, enviar solicitudes inválidas)
 
 2. **Pruebas de responsividad**
+   
    - Probar en diferentes tamaños de pantalla
    - Verificar en dispositivos móviles, tablets y desktop
 
 3. **Pruebas de accesibilidad**
+   
    - Verificar que los elementos son accesibles con teclado
    - Comprobar que los mensajes de error son claros
 
@@ -5539,9 +5589,11 @@ npm start
 ```
 
 Prueba en el navegador:
+
 - `http://localhost:3001/api/health`
 
 #### 2) Levantar el frontend (servidor estático)
+
 En otra terminal:
 
 ```powershell
@@ -5554,6 +5606,7 @@ Abre la URL que te muestre (normalmente `http://localhost:8080`) y escribe un me
 ---
 
 ### Pregunta para el siguiente paso (para mejorar respuestas)
+
 Ahora mismo Dialogflow te responderá **solo** lo que tengas configurado en tus Intents.
 
 - **¿Quieres que el bot responda solo FAQ del curso (respuestas fijas)** o quieres que haga algo más avanzado (por ejemplo, conectarlo a otra IA)?
@@ -5621,4 +5674,150 @@ Hit CTRL-C to stop the server
 [2026-01-14T13:48:57.146Z]  "GET /scripts/main.js" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0"
 [2026-01-14T13:48:57.865Z]  "GET /favicon.ico" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0"
 [2026-01-14T13:48:57.871Z]  "GET /favicon.ico" Error (404): "Not found"
+
+------
+
+interesante respuesta de la IA
+
+Perfecto — revisé la documentación oficial pero no pude obtener la página de Knowledge (la consulta devolvió un 404). Mi siguiente paso es proponerte opciones prácticas para trabajar con contenido en español (usar Intents en Dialogflow, implementar un KB local o traducir los documentos) y puedo implementar la opción que prefieras.## Resumen rápido ✅
+Contexto: quieres añadir contenido en español a la sección Knowledge (beta) de Dialogflow, pero te aparece que solo hay soporte en inglés. Propongo alternativas prácticas y una ruta de trabajo que nos permite avanzar sin bloquearnos en esa limitación.
+
+Opciones y recomendación (priorizadas) 🎯
+Usar Intents en Dialogflow (Recomendado, rápido) ✅
+
+Crear Intents con training phrases y responses en español (Dialogflow maneja español en Intents).
+Ventaja: directo, fácil de probar desde la consola y no depende de Knowledge.
+Ideal para empezar: migrar las FAQ más importantes como Intents.
+KB local (fallback) — implementar en tu backend (muy recomendable) 🛠️
+
+Mantén tus documentos en español en docs/ (por ejemplo docs/kb_es/) y crea un endpoint en el backend (/api/kb-search) que haga búsqueda simple (texto, TF-IDF o fuzzy).
+El frontend pregunta a este endpoint antes/de manera complementaria a Dialogflow y muestra la respuesta más relevante.
+Ventaja: control total del idioma y contenido, fácil de mantener y auditar.
+Traducir a inglés y usar Knowledge como workaround (temporal) 🔁
+
+Traducir los documentos a inglés y subirlos a Knowledge si confirmamos que Knowledge solo acepta inglés.
+Contras: pérdida de matices, dependes de la calidad de la traducción.
+Búsqueda por embeddings / vector search (avanzado) ⚙️
+
+Más preciso para QA-documental: indexar embeddings (OpenAI/otros) y buscar mejores respuestas.
+Recomendado solo si necesitas escala y mejor relevancia.
+Pasos sugeridos (prácticos y mínimos para avanzar) 🔧
+Hacer backup / crear una rama Git (proteger trabajo).
+Prioridad mínima viable (MVP):
+Añadir 5–10 Intents en español para las FAQ más frecuentes.
+Implementar un endpoint /api/kb-search que busque en archivos Markdown/JSON en docs/kb_es/.
+Integrar una llamada desde el frontend: si Dialogflow no responde o confidence baja, consultar el KB local.
+Añadir telemetría básica (logs de preguntas y respuestas) para poder iterar el contenido.
+Tests manuales y documentar el flujo en README.md.
+Extras que puedo implementar ahora (dime qué prefieres) ✨
+A) Crear el endpoint simple /api/kb-search + ejemplo de documento en docs/kb_es/ y UI en el frontend para probarlo.
+B) Crear 5 Intents de ejemplo en español (te doy las frases y respuestas para que tú las pegues en Dialogflow o puedo guiarte paso a paso).
+C) Instalar y configurar nodemon para desarrollo y un script dev (para que reiniciar el backend sea automático), manteniendo el puerto 3001 en uso mientras trabajamos.
+D) Volver a revisar la documentación oficial de Dialogflow sobre Knowledge y confirmarte si acepta español (pude acceder con errores al docs públicos).
+¿Con cuál opción quieres que empiece ahora?
+
+Si quieres avanzar rápido: elijo A (KB local) y C (nodemon) y dejo listo el flujo para que puedas probar preguntas en español sin depender de Knowledge. ✅
+
+---
+
+## Modo Chat Activo en Vista Expandida (2026-01-15)
+
+### Cambios Implementados
+
+#### 1. **Reducción de Header y Footer**
+- **Header padding**: 2rem 3rem → 1rem 2rem
+- **Avatar**: 3.5rem → 2.5rem  
+- **Título**: font-size-xl → font-size-base
+- **Botón cerrar**: 3rem → 2.5rem
+- **Footer padding**: 2.5rem 3rem → 1rem 2rem
+- **Footer text**: font-size-xs → 0.625rem
+- **Footer badges**: Reducidos proporcionalmente
+
+#### 2. **Nuevo Comportamiento de Módulos**
+**ANTES**: Al hacer clic en un módulo, se cerraba la vista expandida y se enviaba el mensaje al chat normal.
+
+**AHORA**: Al hacer clic en un módulo:
+1. Se activa el **modo chat** en la vista expandida
+2. Se ocultan: título hero, campo de búsqueda grande, separador
+3. Se muestra: área de chat en el centro
+4. Los módulos se convierten en un **sidebar lateral compacto**
+5. El mensaje se envía al chat expandido
+6. El historial se mantiene visible
+
+#### 3. **Sidebar de Módulos (Modo Chat Activo)**
+- **Posición**: Fixed, lado izquierdo
+- **Ancho**: 280px (desktop), 240px (tablet)
+- **Diseño**: Tarjetas compactas horizontales
+- **Contenido visible**: Badge + Título (descripción oculta)
+- **Botón toggle**: Para colapsar/expandir sidebar
+- **Responsive**: En móvil, sidebar se oculta por defecto
+
+#### 4. **Área de Chat Expandida**
+- **Ubicación**: Centro de la pantalla
+- **Margin-left**: 280px (para dejar espacio al sidebar)
+- **Componentes**:
+  - Área de mensajes con scroll
+  - Input de chat con botón enviar
+  - Sincronización con chat normal
+- **Funcionalidad**:
+  - Envío de mensajes
+  - Indicador de escritura
+  - Integración con Dialogflow
+  - Fallback a KB local
+
+#### 5. **Funciones JavaScript Agregadas**
+- `activate_chat_mode()`: Activa el modo chat
+- `deactivate_chat_mode()`: Desactiva el modo chat
+- `copy_chat_to_expanded()`: Copia mensajes al chat expandido
+- `send_expanded_chat_message()`: Envía mensajes desde chat expandido
+- `add_message_to_expanded_chat()`: Agrega mensajes al chat expandido
+- `add_loading_to_expanded_chat()`: Muestra indicador de carga
+- `remove_loading_from_expanded_chat()`: Remueve indicador
+- `send_to_ai_api_expanded()`: Envía a Dialogflow desde chat expandido
+
+#### 6. **Estilos CSS Agregados** (~275 líneas)
+- `.chat-active`: Clase para activar modo chat
+- `.expanded-chat-area`: Área de chat expandida
+- `.expanded-chat-messages`: Contenedor de mensajes
+- `.expanded-chat-input-area`: Área de input
+- `.sidebar-toggle`: Botón para colapsar sidebar
+- `.sidebar-collapsed`: Estado colapsado del sidebar
+- Media queries responsive para tablet y móvil
+
+### Flujo de Uso
+
+1. Usuario abre vista expandida (botón `open_in_full`)
+2. Ve 4 tarjetas de módulos grandes
+3. Hace clic en un módulo (ej: SD1)
+4. **Transición animada**:
+   - Hero y búsqueda se ocultan
+   - Módulos se mueven al sidebar izquierdo
+   - Aparece área de chat en el centro
+5. Se envía mensaje predefinido del módulo
+6. Usuario puede continuar chateando
+7. Puede cambiar de módulo haciendo clic en el sidebar
+8. Puede colapsar sidebar con botón toggle
+9. Al cerrar vista expandida, vuelve a la normalidad
+
+### Archivos Modificados
+
+1. **styles/main.css**:
+   - Reducción de tamaños header/footer (+12 propiedades)
+   - Estilos modo chat activo (+275 líneas)
+
+2. **scripts/main.js**:
+   - Área de chat en HTML generado (+23 líneas)
+   - Botón toggle sidebar (+4 líneas)
+   - Cambio comportamiento módulos (+3 líneas)
+   - Nuevas funciones chat expandido (+241 líneas)
+   - Event listeners (+24 líneas)
+
+### Características Técnicas
+
+- **Sincronización**: Chat expandido y chat normal están sincronizados
+- **Historial**: Se mantiene el historial de conversaciones
+- **Sesión**: Se mantiene la sesión de Dialogflow
+- **Responsive**: Funciona en desktop, tablet y móvil
+- **Accesibilidad**: Todos los botones tienen aria-labels
+- **Performance**: Transiciones suaves con CSS transitions
 
